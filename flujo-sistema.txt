@@ -1,0 +1,8 @@
+Flujo del sistema Petición en 3 Clics:
+
+1. Un ciudadano ingresa a la plataforma y crea una nueva causa describiendo el problema.
+2. La causa se guarda automáticamente en la base de datos del sistema.
+3. Otros ciudadanos pueden ver la causa y registrar su apoyo con datos básicos.
+4. El sistema cuenta automáticamente la cantidad de apoyos recibidos.
+5. Cuando se alcanza el objetivo, el sistema genera un documento PDF con todos los apoyos.
+6. El PDF se puede descargar y entregar a las instituciones para exigir una respuesta.

@@ -1,0 +1,10 @@
+Automatización con n8n y Telegram para Petición en 3 Clics
+
+Evento que activa la automatización: 
+Cuando una nueva persona registra su apoyo en una causa.
+
+Mensaje que se envía: 
+Alerta: Tu causa recibió un nuevo apoyo. Revisa el avance en la plataforma.
+
+Información que no debe enviarse por seguridad:
+No se deben enviar datos personales como número de cédula, teléfono, dirección exacta, correo completo ni comentarios privados de las personas que apoyaron.

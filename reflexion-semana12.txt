@@ -1,0 +1,7 @@
+Durante el curso aprendí que la tecnología es una herramienta clave para fortalecer la participación ciudadana. 
+Antes pensaba que participar era solo salir a marchas o ir a reuniones, pero ahora veo que con plataformas como Petición en 3 Clics se puede organizar a la comunidad de forma rápida y transparente.
+
+Entendí la importancia de proteger los datos de las personas y de automatizar procesos con herramientas como n8n para no hacer todo manual. 
+También aprendí a trabajar de forma colaborativa usando Git y GitHub, lo que facilita que varias personas aporten a un mismo proyecto.
+
+En conclusión, la tecnología bien usada nos ayuda a exigir nuestros derechos de manera organizada y a que las instituciones nos escuchen más.

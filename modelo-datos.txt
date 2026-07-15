@@ -1,0 +1,18 @@
+Entidad: Causa
+- id: Identificador único de la causa
+- titulo: Título de la causa o petición
+- descripcion: Descripción del problema
+- fecha: Fecha de creación de la causa
+- estado: Activa, cerrada, etc.
+
+Entidad: Apoyo
+- id: Identificador único del apoyo
+- causa_id: Identificador de la causa a la que se apoya
+- nombre: Nombre de la persona que apoya
+- correo: Correo electrónico de la persona
+- fecha_apoyo: Fecha en que se registró el apoyo
+
+Explicación de las entidades:
+
+Entidad Causa: Sirve para guardar la información principal de cada petición que se crea en la plataforma.
+Entidad Apoyo: Sirve para registrar a cada persona que decide apoyar una causa y se relaciona con la entidad Causa.
